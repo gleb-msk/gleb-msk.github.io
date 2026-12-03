@@ -44,6 +44,14 @@
     }
   });
 
+  const screenshotButton = document.querySelector('.agent-evidence__screen');
+  const screenshotDialog = document.getElementById('agent-screenshot');
+  if (screenshotButton && screenshotDialog?.showModal) {
+    screenshotButton.disabled = false;
+    screenshotButton.addEventListener('click', () => screenshotDialog.showModal());
+    screenshotDialog.addEventListener('close', () => screenshotButton.focus({ preventScroll: true }));
+  }
+
   const destinations = links.map(link => [link, document.getElementById(link.hash.slice(1))]);
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const scenes = [...document.querySelectorAll('[data-scene], [data-reveal]')];

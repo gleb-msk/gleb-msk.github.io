@@ -20,9 +20,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/portfolio.css?v=15">
-  <script src="assets/portfolio-i18n.js?v=13" defer></script>
-  <script src="assets/portfolio.js?v=5" defer></script>
+  <link rel="stylesheet" href="assets/portfolio.css?v=16">
+  <script src="assets/portfolio-i18n.js?v=14" defer></script>
+  <script src="assets/portfolio.js?v=6" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main" data-i18n="skip">Перейти к содержимому</a>
@@ -166,10 +166,12 @@
                   </ol>
                   <p class="agent-evidence__status" data-i18n="agentHandoff">Диалог передан команде.</p>
                 </div>
-                <a class="agent-evidence__screen" href="assets/technorely-agent-widget.png" target="_blank" rel="noopener noreferrer">
-                  <img src="assets/technorely-agent-widget.png" width="443" height="734" alt="" loading="lazy">
-                  <span data-i18n="agentScreenshot" data-ui-icon="camera">Скриншот виджета</span>
-                </a>
+                <button class="agent-evidence__screen" type="button" aria-haspopup="dialog" aria-controls="agent-screenshot"
+                  aria-label="Открыть скриншот виджета" data-i18n-aria="openScreenshot" disabled>
+                  <span class="screenshot-crop">
+                    <img src="assets/technorely-agent-widget.png" width="443" height="734" alt="" loading="lazy">
+                  </span>
+                </button>
               </div>
             </figure>
           </article>
@@ -394,6 +396,17 @@
       <div><a data-ui-icon="github" href="https://github.com/gleb-msk" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#top" data-i18n="backTop">Наверх</a></div>
     </div>
   </footer>
+  <dialog class="screenshot-dialog" id="agent-screenshot" aria-label="Скриншот виджета" data-i18n-aria="agentScreenshot">
+    <form method="dialog">
+      <button class="screenshot-dialog__close" type="submit" aria-label="Закрыть скриншот" data-i18n-aria="closeScreenshot" autofocus>
+        <span aria-hidden="true">×</span>
+      </button>
+    </form>
+    <div class="screenshot-crop">
+      <img src="assets/technorely-agent-widget.png" width="443" height="734" loading="lazy"
+        alt="Форма начала разговора с ИИ-агентом Technorely" data-i18n-alt="agentScreenshotAlt">
+    </div>
+  </dialog>
   <p class="toast" id="toast" role="status" aria-live="polite"></p>
 </body>
 </html>
