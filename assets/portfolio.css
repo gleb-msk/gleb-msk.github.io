@@ -903,8 +903,10 @@ html:has(.screenshot-dialog[open]) { overflow: hidden; }
   .service-shortcuts, .service-grid { grid-template-columns: minmax(0, 1fr); }
   .service-shortcuts a { grid-template-columns: auto minmax(0, 1fr); align-items: start; column-gap: .7rem; }
   .service-shortcuts a::before { grid-row: span 2; margin-block-end: 0; }
-  .agent-evidence, .agent-service-proof { grid-template-columns: minmax(0, 1fr); }
-  .agent-evidence__screen { inline-size: min(100%, 10rem); justify-self: center; }
+  .agent-evidence, .agent-service-proof {
+    grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 21vw, 6.25rem);
+    gap: .65rem;
+  }
 }
 
 @media (max-width: 23rem) {

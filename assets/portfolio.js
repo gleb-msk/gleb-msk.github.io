@@ -47,9 +47,25 @@
   const screenshotButton = document.querySelector('.agent-evidence__screen');
   const screenshotDialog = document.getElementById('agent-screenshot');
   if (screenshotButton && screenshotDialog?.showModal) {
+    let pressedBackdrop = false;
+    function isBackdrop(event) {
+      if (event.target !== screenshotDialog) return false;
+      const { left, right, top, bottom } = screenshotDialog.getBoundingClientRect();
+      return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom;
+    }
+
     screenshotButton.disabled = false;
     screenshotButton.addEventListener('click', () => screenshotDialog.showModal());
-    screenshotDialog.addEventListener('close', () => screenshotButton.focus({ preventScroll: true }));
+    screenshotDialog.addEventListener('pointerdown', event => {
+      pressedBackdrop = isBackdrop(event);
+    });
+    screenshotDialog.addEventListener('click', event => {
+      if (pressedBackdrop && isBackdrop(event)) screenshotDialog.close();
+    });
+    screenshotDialog.addEventListener('close', () => {
+      pressedBackdrop = false;
+      screenshotButton.focus({ preventScroll: true });
+    });
   }
 
   const destinations = links.map(link => [link, document.getElementById(link.hash.slice(1))]);
