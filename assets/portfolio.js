@@ -50,15 +50,38 @@
   const pendingScenes = new Set(scenes);
   let active;
   let queued = false;
+  let lastScrollY = Math.max(0, window.scrollY);
+  let scrollDirection = 0;
+  let directionStart = lastScrollY;
+
+  function updateHeader(scrollY, height) {
+    const direction = Math.sign(scrollY - lastScrollY);
+    if (direction && direction !== scrollDirection) {
+      scrollDirection = direction;
+      directionStart = lastScrollY;
+    }
+    lastScrollY = scrollY;
+
+    if (scrollY <= height || header.querySelector(':focus-visible')) {
+      header.classList.remove('header--hidden');
+      directionStart = scrollY;
+    } else if (Math.abs(scrollY - directionStart) >= 10) {
+      header.classList.toggle('header--hidden', scrollDirection > 0);
+    }
+  }
+
   function updateNavigation() {
     queued = false;
-    const headerBottom = header.getBoundingClientRect().bottom;
+    const scrollY = Math.max(0, window.scrollY);
+    const headerHeight = header.offsetHeight;
+    updateHeader(scrollY, headerHeight);
+    const headerBottom = header.classList.contains('header--hidden') ? 0 : headerHeight;
     const line = headerBottom + Math.min(window.innerHeight * 0.21, 130);
     let next;
     for (const [link, section] of destinations) {
       if (section.getBoundingClientRect().top <= line) next = link;
     }
-    if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+    if (scrollY > 0 && scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
       next = links.at(-1);
     }
     if (active !== next) {
@@ -85,6 +108,7 @@
   window.addEventListener('scroll', scheduleNavigation, { passive: true });
   window.addEventListener('resize', scheduleNavigation);
   window.addEventListener('pageshow', scheduleNavigation);
+  header.addEventListener('focusin', scheduleNavigation);
   document.querySelectorAll('.project details').forEach(details => details.addEventListener('toggle', scheduleNavigation));
   reducedMotion.addEventListener('change', event => {
     if (event.matches) scenes.forEach(scene => scene.classList.remove('is-in-view'));

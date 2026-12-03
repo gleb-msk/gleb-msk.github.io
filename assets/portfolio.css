@@ -108,7 +108,14 @@ img { display: block; max-width: 100%; }
 .skip { position: fixed; inset: .6rem auto auto var(--gutter); z-index: 20; padding: .55rem .85rem; background: var(--accent); color: var(--deep); transform: translateY(-180%); }
 .skip:focus { transform: none; }
 
-.header { position: sticky; inset-block-start: 0; z-index: 10; background: var(--canvas); border-bottom: 1px solid var(--line); }
+.header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 10;
+  background: var(--canvas);
+  border-bottom: 1px solid var(--line);
+}
+.header--hidden { transform: translateY(-100%); }
 
 .header__inner {
   display: grid;
@@ -516,6 +523,7 @@ img { display: block; max-width: 100%; }
 .agent-evidence__screen {
   display: grid;
   gap: .38rem;
+  min-inline-size: 0;
   color: #ffe2c6;
   font-size: .85rem;
   font-weight: 670;
@@ -523,6 +531,7 @@ img { display: block; max-width: 100%; }
   text-underline-offset: .22em;
 }
 .agent-evidence__screen img { inline-size: 100%; block-size: auto; border-radius: .45rem; }
+.agent-evidence__screen span { overflow-wrap: anywhere; }
 .agent-evidence__screen:focus-visible { outline-color: #ffca8d; }
 
 .project__stack {
@@ -853,9 +862,20 @@ img { display: block; max-width: 100%; }
   .service-shortcuts a { grid-template-columns: auto minmax(0, 1fr); align-items: start; column-gap: .7rem; }
   .service-shortcuts a::before { grid-row: span 2; margin-block-end: 0; }
   .agent-evidence { grid-template-columns: minmax(0, 1fr); }
-  .agent-evidence__screen { display: flex; align-items: center; justify-self: start; gap: .6rem; }
-  .agent-evidence__screen img { inline-size: 3.8rem; }
-  .agent-service-proof { grid-template-columns: minmax(0, 1fr) minmax(5rem, 28%); }
+  .agent-service-proof { grid-template-columns: minmax(0, 1fr); }
+  .agent-evidence__screen, .agent-service-proof .agent-evidence__screen {
+    display: grid;
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+    align-items: center;
+    gap: .65rem;
+    min-block-size: 3rem;
+    padding: .45rem .65rem;
+    border: 1px solid #b98460;
+    border-radius: .45rem;
+    background: #422b20;
+    text-decoration: none;
+  }
+  .agent-evidence__screen span { font-size: .94rem; }
 }
 
 @media (max-width: 23rem) {
@@ -865,6 +885,7 @@ img { display: block; max-width: 100%; }
 }
 
 @media screen and (prefers-reduced-motion: no-preference) {
+  .header { transition: transform 190ms ease; }
   .pipeline-preview.is-in-view .pipeline-preview__node {
     animation: pipeline-node 570ms ease-out var(--stage-delay);
   }
