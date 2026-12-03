@@ -1,497 +1,399 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
-<meta name="robots" content="index, follow"/>
-<meta name="author" content="Глеб Москалёв"/>
-<link rel="canonical" href="https://gleb-msk.github.io/"/>
-<title>Глеб Москалёв — DevOps Engineer · Резюме и портфолио 2026</title>
-<meta name="description" content="Резюме и портфолио DevOps-инженера: 2+ года в production, CI/CD, Docker, AWS. Открыт к предложениям. Скачать резюме PDF, написать в Telegram — контакты на сайте."/>
-<meta name="keywords" content="DevOps, CI/CD, Docker, Kubernetes, AWS, мониторинг, Nginx, GitLab, резюме DevOps, инженер инфраструктуры"/>
-<meta property="og:type" content="website"/>
-<meta property="og:site_name" content="Глеб Москалёв — DevOps Engineer"/>
-<meta property="og:title" content="Глеб Москалёв — DevOps Engineer · Резюме и портфолио 2026"/>
-<meta property="og:description" content="Резюме и портфолио DevOps: 2+ года в production. Скачать PDF, написать в Telegram."/>
-<meta property="og:locale" content="ru_RU"/>
-<meta property="og:url" content="https://gleb-msk.github.io/"/>
-<meta property="og:image" content="https://gleb-msk.github.io/og-image.png"/>
-<meta property="og:image:width" content="1200"/>
-<meta property="og:image:height" content="630"/>
-<meta property="og:image:alt" content="Глеб Москалёв — DevOps Engineer"/>
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://gleb-msk.github.io/og-image.png"/>
-<meta name="twitter:image:alt" content="Глеб Москалёв — DevOps Engineer"/>
-<meta name="twitter:title" content="Глеб Москалёв — DevOps Engineer · Резюме 2026"/>
-<meta name="twitter:description" content="Резюме и портфолио DevOps: 2+ года в production. Скачать PDF, написать в Telegram."/>
-<meta name="theme-color" content="#0b1020"/>
-<!-- Яндекс.Вебмастер: замените content на код из раздела «Подтверждение прав» -->
-<meta name="yandex-verification" content=""/>
-<link rel="icon" href="favicon.ico" sizes="any"/>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"/>
-<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
-<link rel="manifest" href="manifest.json"/>
-<link rel="preload" as="image" href="assets/avatar.jpg"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="styles.css?v=22" rel="stylesheet">
-<script src="i18n.js?v=2"></script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Глеб Москалёв — DevOps Engineer","url":"https://gleb-msk.github.io/","description":"Портфолио DevOps-инженера: проекты, навыки, опыт, контакты.","inLanguage":"ru","publisher":{"@id":"https://gleb-msk.github.io/#person"}}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://gleb-msk.github.io/#person","name":"Глеб Москалёв","url":"https://gleb-msk.github.io/","image":"https://gleb-msk.github.io/og-image.png","jobTitle":"DevOps Engineer","description":"Эксплуатация и развитие production/stage инфраструктуры: Docker/Compose, GitLab CI/CD, Nginx/TLS, мониторинг. Опыт с AWS, Kubernetes.","email":"mailto:gleb.moskalov@mail.ru","sameAs":["https://t.me/nevnature","https://gleb-msk.github.io/"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Национальный юридический университет им. Ярослава Мудрого"},{"@type":"Organization","name":"Technorely"}],"knowsAbout":["DevOps","CI/CD","Docker","Kubernetes","AWS","Nginx","мониторинг"]}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7efe5">
+  <meta name="description" content="Глеб Москалёв, разработчик и DevOps-инженер. Приложения для браузеров, iOS и Android, чат-боты, ИИ-агенты, интеграции, CI/CD и AWS." data-i18n-content="metaDesc">
+  <link rel="canonical" href="https://gleb-msk.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Глеб Москалёв — разработка ПО и DevOps" data-i18n-content="metaTitle">
+  <meta property="og:description" content="Глеб Москалёв, разработчик и DevOps-инженер. Приложения для браузеров, iOS и Android, чат-боты, ИИ-агенты, интеграции, CI/CD и AWS." data-i18n-content="metaDesc">
+  <meta property="og:url" content="https://gleb-msk.github.io/">
+  <meta property="og:image" content="https://gleb-msk.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Глеб Москалёв, DevOps Engineer. CI/CD, AWS и production.">
+  <meta name="twitter:card" content="summary_large_image">
+  <title data-i18n="metaTitle">Глеб Москалёв — разработка ПО и DevOps</title>
+  <link rel="icon" href="assets/icon-laptop.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/portfolio.css?v=14">
+  <script src="assets/portfolio-i18n.js?v=13" defer></script>
+  <script src="assets/portfolio.js?v=4" defer></script>
 </head>
-<body class="page-load page-premium">
-  <div id="scrollProgress" class="scrollProgress" aria-hidden="true"></div>
-<a class="skip" href="#about" data-i18n="skip">Перейти к контенту</a>
-<header class="header" id="top">
-<div class="container header__inner">
-<a class="brand" href="#top" data-i18n-aria="brandAria">
-<span class="brand__logo">&lt;GM /&gt;</span>
-</a>
-<nav aria-label="Навигация" class="nav">
-<a class="nav__link" href="#about" data-i18n="navAbout">Обо мне</a>
-<a class="nav__link" href="#career" data-i18n="navCareer">Карьера</a>
-<a class="nav__link" href="#education" data-i18n="navEducation">Образование</a>
-<a class="nav__link" href="#skills" data-i18n="navSkills">Навыки</a>
-<a class="nav__link" href="#projects" data-i18n="navProjects">Проекты</a>
-<a class="nav__link" href="#experience" data-i18n="navExperience">Опыт</a>
-<a class="nav__link" href="#contacts" data-i18n="navContacts">Контакты</a>
-</nav>
-<div class="header__actions">
-<button type="button" class="theme-toggle" id="themeToggle" data-i18n-aria="ariaTheme">
-  <span class="theme-toggle__track">
-    <span class="theme-toggle__thumb"></span>
-  </span>
-  <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">🌙</span>
-  <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀️</span>
-</button>
-<button type="button" class="lang-toggle" id="langToggle" aria-label="English" title="English">EN</button>
-<a class="btn btn--primary" download="Gleb_Moskalev_CV.pdf" href="cv.pdf" id="cvDownload" data-i18n="btnCv">Скачать резюме</a>
-<button type="button" class="burger" id="burger" data-i18n-aria="ariaBurger">
-<span></span><span></span><span></span>
-</button>
-</div>
-</div>
-<div aria-hidden="true" class="mobile" id="mobileMenu">
-<div class="mobile__inner">
-<a class="mobile__link" href="#about" data-i18n="navAbout">Обо мне</a>
-<a class="mobile__link" href="#career" data-i18n="navCareer">Карьера</a>
-<a class="mobile__link" href="#education" data-i18n="navEducation">Образование</a>
-<a class="mobile__link" href="#skills" data-i18n="navSkills">Навыки</a>
-<a class="mobile__link" href="#projects" data-i18n="navProjects">Проекты</a>
-<a class="mobile__link" href="#experience" data-i18n="navExperience">Опыт</a>
-<a class="mobile__link" href="#contacts" data-i18n="navContacts">Контакты</a>
-<div class="mobile__cta">
-<a class="btn btn--primary btn--full" download="Gleb_Moskalev_CV.pdf" href="cv.pdf" data-i18n="btnCv">Скачать резюме</a>
-</div>
-</div>
-</div>
-</header>
-<main>
-<!-- HERO -->
-<section class="hero">
-<div class="container hero__grid">
-<div class="hero__left">
-<div class="hero__badge">
-<span class="pill" data-i18n="heroPill1">DevOps Engineer</span>
-<span class="pill pill--muted" data-i18n="heroPill2">2+ года в production</span>
-<span class="pill pill--muted" data-i18n="heroPill3">Удалённо</span>
-</div>
-<h1 class="hero__title" data-i18n="heroTitle">Глеб Москалёв</h1>
-<p class="hero__tagline" data-i18n="heroTagline">DevOps-инженер: 2+ года в production, несколько проектов параллельно.</p>
-<p class="hero__subtitle" data-i18n="heroSubtitle">Production и stage: контейнеры, CI/CD, мониторинг. Опыт с миграциями БД, health-checks, откатом по тегам.</p>
-<div class="hero__quick">
-<div class="quick">
-<div class="quick__k" data-i18n="heroQuickFocus">Фокус</div>
-<div class="quick__v" data-i18n="heroQuickFocusVal">CI/CD, контейнеры, мониторинг и инциденты</div>
-</div>
-<div class="quick">
-<div class="quick__k" data-i18n="heroQuickCity">Город</div>
-<div class="quick__v" data-i18n="heroQuickCityVal">Краснодар</div>
-</div>
-<div class="quick">
-<div class="quick__k" data-i18n="heroQuickContacts">Контакты</div>
-<div class="quick__v quick__v--contacts">
-<a href="mailto:gleb.moskalov@mail.ru">gleb.moskalov@mail.ru</a>
-</div>
-</div>
-</div>
-<div class="hero__cta">
-<a class="btn btn--primary" href="#projects" data-i18n="heroCtaProjects">Смотреть проекты</a>
-<a class="btn btn--primary btn--telegram" href="https://t.me/nevnature" rel="noopener noreferrer" target="_blank" data-i18n="heroCtaTelegram">Написать в Telegram</a>
-<a class="btn btn--ghost" href="#contacts"><span class="btn__text" data-i18n="heroCtaContact">Связаться</span><span class="btn__arrow" aria-hidden="true">→</span></a>
-<p class="hero__cv-date"><span data-i18n="cvDate">Резюме актуально на февраль 2026</span></p>
-</div>
-</div>
-<div class="hero__right">
-<div class="avatar">
-<img class="avatar__img" alt="Глеб Москалёв — DevOps Engineer" width="400" height="400" loading="lazy" src="assets/avatar.jpg"/>
-</div>
-<div class="hero__card">
-<div class="hero__card-title" data-i18n="heroStrengthsTitle">Сильные стороны</div>
-<ul class="bullets reveal-stagger">
-<li data-i18n="heroStrengths1">Быстро нахожу причину сбоев и возвращаю сервис в строй — логи, метрики, алерты.</li>
-<li data-i18n="heroStrengths2">Health‑checks, миграции БД в пайплайне, откат по тегам за минуты.</li>
-<li data-i18n="heroStrengths3">Надёжный edge: DNS, TLS, reverse‑proxy — сервис доступен и защищён.</li>
-</ul>
-</div>
-</div>
-</div>
-<div aria-hidden="true" class="hero__bg"></div>
-</section>
-<div class="hero-strip" aria-hidden="true">
-<div class="container hero-strip__inner">
-<span class="hero-strip__label" data-i18n="heroStripLabel">Основной стек</span>
-<span class="hero-strip__text" data-i18n="heroKeywords">DevOps · CI/CD · Docker · Kubernetes · AWS · Мониторинг</span>
-</div>
-</div>
-<!-- ABOUT -->
-<section class="section" id="about">
-<div class="container">
-<div class="section__title-wrap">
-<img src="assets/icon-person.svg" alt="" class="section__title-icon" width="36" height="36" aria-hidden="true"/>
-<h2 class="section__title" data-i18n="sectionAboutTitle">Обо мне</h2>
-</div>
-<p class="section__lead" data-i18n="sectionAboutLead">DevOps-инженер с опытом в production: контейнеры, CI/CD, мониторинг, разбор инцидентов. Работал с Docker/Compose, GitLab CI, Nginx, AWS (ECS, RDS, CloudWatch).</p>
-<div class="cards">
-<div class="card">
-<div class="card__topic">
-<img src="assets/icon-hands.svg" alt="" class="card__topic-icon" width="32" height="32" aria-hidden="true"/>
-<span class="card__title" data-i18n="aboutCard1Title">Чем полезен</span>
-</div>
-<p class="card__text" data-i18n="aboutCard1Text">Поднимаю и веду окружения под ключ: контейнеры, Nginx, CI/CD от сборки до деплоя, миграции БД в релизе, бэкапы и восстановление. Плюс мониторинг и разбор инцидентов — сервис под контролем.</p>
-</div>
-<div class="card">
-<div class="card__topic">
-<img src="assets/icon-laptop.svg" alt="" class="card__topic-icon" width="32" height="32" aria-hidden="true"/>
-<span class="card__title" data-i18n="aboutCard2Title">Подход к сбоям</span>
-</div>
-<p class="card__text" data-i18n="aboutCard2Text">Сначала возвращаю доступность и ограничиваю зону влияния, затем ищу причину и фиксирую в документации. Добавляю защиту: алерты, лимиты, health‑checks и runbooks, чтобы инцидент не повторился.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- CAREER -->
-<section class="section" id="career">
-<div class="container">
-<div class="section__head">
-<h2 class="section__title" data-i18n="sectionCareerTitle">Карьера</h2>
-<p class="section__hint" data-i18n="sectionCareerHint">Компании и роли за последние годы.</p>
-</div>
-<div class="career-timeline">
-<div class="career-item career-item--intern">
-<span class="career__period" data-i18n="career0Period">сен 2023 – дек 2023</span>
-<div class="career__info">
-<strong class="career__company">Technorely</strong>
-<span class="career__role" data-i18n="career0Role">DevOps Intern (стажировка)</span>
-</div>
-</div>
-<div class="career-item">
-<span class="career__period" data-i18n="career1Period">дек 2023 – н.в.</span>
-<div class="career__info">
-<strong class="career__company">Technorely</strong>
-<span class="career__role" data-i18n="career1Role">DevOps Engineer</span>
-</div>
-</div>
-<div class="career-item">
-<span class="career__period" data-i18n="career2Period">дек 2023 – н.в.</span>
-<div class="career__info">
-<strong class="career__company">On The Mend</strong>
-<span class="career__role" data-i18n="career2Role">DevOps Engineer (AWS)</span>
-</div>
-</div>
-<div class="career-item">
-<span class="career__period" data-i18n="career3Period">дек 2023 – н.в.</span>
-<div class="career__info">
-<strong class="career__company">Korporatio</strong>
-<span class="career__role" data-i18n="career3Role">DevOps Engineer (Web + Solana)</span>
-</div>
-</div>
-<div class="career-item">
-<span class="career__period" data-i18n="career4Period">дек 2023 – н.в.</span>
-<div class="career__info">
-<strong class="career__company">Careclix</strong>
-<span class="career__role" data-i18n="career4Role">DevOps Engineer</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- EDUCATION -->
-<section class="section" id="education">
-<div class="container">
-<div class="section__head">
-<h2 class="section__title" data-i18n="sectionEducationTitle">Образование</h2>
-<p class="section__hint" data-i18n="sectionEducationHint">Вуз и стажировка.</p>
-</div>
-<div class="career-timeline">
-<div class="career-item">
-<span class="career__period" data-i18n="edu1Period">сен 2018 – июн 2020</span>
-<div class="career__info">
-<strong class="career__company" data-i18n="edu1Name">Национальный юридический университет им. Ярослава Мудрого</strong>
-<span class="career__role" data-i18n="edu1Role">Высшее образование</span>
-</div>
-</div>
-<div class="career-item">
-<span class="career__period" data-i18n="edu2Period">сен 2023 – дек 2023</span>
-<div class="career__info">
-<strong class="career__company">Technorely</strong>
-<span class="career__role" data-i18n="edu2Role">DevOps Intern (стажировка)</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- SKILLS -->
-<section class="section" id="skills">
-<div class="container">
-<div class="section__head">
-<h2 class="section__title" data-i18n="sectionSkillsTitle">Навыки</h2>
-<p class="section__hint" data-i18n="sectionSkillsHint">Инструменты и стек, с которыми работаю в production (часть — в активной практике).</p>
-</div>
-<div class="skillgrid">
-<div class="skillgroup">
-<div class="skillgroup__title">OS / Scripting</div>
-<div class="logos">
-<div class="logo" title="Linux"><img class="logoImg" alt="" src="assets/linux.svg" data-fallback="🐧" /><span class="logoLabel">Linux</span></div>
-<div class="logo" title="Bash"><img class="logoImg" alt="Bash" src="assets/bash.svg" data-fallback="B" /><span class="logoLabel">Bash</span></div>
-</div>
-</div>
-<div class="skillgroup">
-<div class="skillgroup__title">Containers</div>
-<div class="logos">
-<div class="logo" title="Docker"><img class="logoImg" alt="" src="assets/docker.svg" data-fallback="🐳" /><span class="logoLabel">Docker</span></div>
-<div class="logo" title="Docker Compose"><img class="logoImg" alt="" src="assets/docker-compose.svg" data-fallback="DC" /><span class="logoLabel">Docker Compose</span></div>
-<div class="logo" title="Kubernetes"><img class="logoImg" alt="" src="assets/kubernetes.svg" data-fallback="K" /><span class="logoLabel">Kubernetes</span></div>
-</div>
-</div>
-<div class="skillgroup">
-<div class="skillgroup__title">CI/CD</div>
-<div class="logos">
-<div class="logo" title="GitLab CI/CD"><img class="logoImg" alt="" src="assets/gitlab.svg" data-fallback="GL" /><span class="logoLabel">GitLab CI/CD</span></div>
-<div class="logo" title="Jenkins"><img class="logoImg" alt="" src="assets/jenkins.svg" data-fallback="J" /><span class="logoLabel">Jenkins</span></div>
-<div class="logo" title="Git"><img class="logoImg" alt="" src="assets/git.svg" data-fallback="G" /><span class="logoLabel">Git</span></div>
-<div class="logo" title="GitHub"><img class="logoImg" alt="" src="assets/github.svg" data-fallback="GH" /><span class="logoLabel">GitHub</span></div>
-<div class="logo" title="Bitbucket"><img class="logoImg" alt="" src="assets/bitbucket.svg" data-fallback="BB" /><span class="logoLabel">Bitbucket</span></div>
-</div>
-</div>
-<div class="skillgroup">
-<div class="skillgroup__title">Web / Proxy</div>
-<div class="logos">
-<div class="logo" title="Nginx"><img class="logoImg" alt="" src="assets/Nginx.svg" data-fallback="N" /><span class="logoLabel">Nginx</span></div>
-<div class="logo" title="Let's Encrypt"><img class="logoImg" alt="" src="assets/letsencrypt.svg" data-fallback="LE" /><span class="logoLabel">Let's Encrypt</span></div>
-<div class="logo" title="Cloudflare"><img class="logoImg" alt="" src="assets/cloudflare.svg" data-fallback="CF" /><span class="logoLabel">Cloudflare</span></div>
-<div class="logo" title="GoDaddy"><img class="logoImg" alt="" src="assets/godaddy.svg" data-fallback="GD" /><span class="logoLabel">GoDaddy</span></div>
-</div>
-</div>
-<div class="skillgroup">
-<div class="skillgroup__title">Databases / Cache</div>
-<div class="logos">
-<div class="logo" title="PostgreSQL"><img class="logoImg" alt="" src="assets/postgresql.svg" data-fallback="PG" /><span class="logoLabel">PostgreSQL</span></div>
-<div class="logo" title="Redis"><img class="logoImg" alt="" src="assets/redis.svg" data-fallback="R" /><span class="logoLabel">Redis</span></div>
-<div class="logo" title="ClickHouse"><img class="logoImg" alt="" src="assets/clickhouse.svg" data-fallback="CH" /><span class="logoLabel">ClickHouse</span></div>
-</div>
-</div>
-<div class="skillgroup">
-<div class="skillgroup__title">Monitoring</div>
-<div class="logos">
-<div class="logo" title="Prometheus"><img class="logoImg" alt="" src="assets/prometheus.svg" data-fallback="P" /><span class="logoLabel">Prometheus</span></div>
-<div class="logo" title="Grafana"><img class="logoImg" alt="" src="assets/grafana.svg" data-fallback="G" /><span class="logoLabel">Grafana</span></div>
-<div class="logo" title="Sentry"><img class="logoImg" alt="" src="assets/sentry.svg" data-fallback="S" /><span class="logoLabel">Sentry</span></div>
-</div>
-</div>
-<div class="skillgroup">
-<div class="skillgroup__title">Cloud / Providers</div>
-<div class="logos">
-<div class="logo" title="AWS"><img class="logoImg" alt="" src="assets/amazon.svg" data-fallback="AWS" /><span class="logoLabel">AWS</span><span class="logoMeta">EC2 / ECS / RDS / ALB / Route53 / S3 / CloudWatch</span></div>
-<div class="logo" title="Hetzner"><img class="logoImg" alt="" src="assets/Hetzner.svg" data-fallback="H" /><span class="logoLabel">Hetzner</span></div>
-</div>
-</div>
-<div class="skillgroup">
-<div class="skillgroup__title">Infrastructure as Code</div>
-<div class="logos">
-<div class="logo" title="Ansible"><img class="logoImg" alt="" src="assets/ansible.svg" data-fallback="A" /><span class="logoLabel">Ansible</span></div>
-<div class="logo" title="Terraform"><img class="logoImg" alt="" src="assets/terraform.svg" data-fallback="T" /><span class="logoLabel">Terraform</span></div>
-</div>
-</div>
-<div class="skillgroup">
-<div class="skillgroup__title">Tools</div>
-<div class="logos">
-<div class="logo" title="Jira"><img class="logoImg" alt="" src="assets/jira.svg" data-fallback="J" /><span class="logoLabel">Jira</span></div>
-<div class="logo" title="Confluence"><img class="logoImg" alt="" src="assets/confluence.svg" data-fallback="C" /><span class="logoLabel">Confluence</span></div>
-<div class="logo" title="Nextcloud"><img class="logoImg" alt="" src="assets/nextcloud.svg" data-fallback="N" /><span class="logoLabel">Nextcloud</span></div>
-<div class="logo" title="Bitwarden"><img class="logoImg" alt="" src="assets/bitwarden.svg" data-fallback="BW" /><span class="logoLabel">Bitwarden</span></div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- PROJECTS -->
-<section class="section" id="projects">
-<div class="container">
-<div class="section__head">
-<h2 class="section__title" data-i18n="sectionProjectsTitle">Проекты</h2>
-<p class="section__hint" data-i18n="sectionProjectsHint">Ключевые кейсы: что сделал и какой результат.</p>
-</div>
-<div class="cards cards--projects">
-<article class="card card--project">
-<div class="card__project-logo"><img src="assets/technorely-logo.png" alt="Technorely" class="card__project-logo-img" width="120" height="48"/></div>
-<h3 class="card__title" data-i18n="project1Title">Technorely — стабильный prod и preview для команды</h3>
-<p class="card__text" data-i18n="project1Text">Поддержка и развитие инфраструктуры веб-платформы: Docker Compose (frontend/backend/Postgres/Redis), Nginx + TLS, GitLab CI/CD с деплоем по тегам. Встроил миграции БД в релиз, откат и восстановление из дампа. Поднял preview-окружения для веток feat/* — команда проверяет фичи до мержа без риска для prod.</p>
-<div class="meta">
-<span class="meta__item">Docker/Compose</span>
-<span class="meta__item">GitLab CI/CD</span>
-<span class="meta__item">Nginx/TLS</span>
-<span class="meta__item">Postgres/Redis</span>
-</div>
-<a class="card__project-link link--external" href="https://technorely.com" rel="noopener noreferrer" target="_blank" data-i18n="projectLink1">Сайт: technorely.com</a>
-</article>
-<article class="card card--project">
-<div class="card__project-logo"><img src="assets/careclix-logo.png" alt="Careclix" class="card__project-logo-img" width="120" height="48"/></div>
-<h3 class="card__title" data-i18n="project2Title">Careclix — изолированные стенды для dev и QA</h3>
-<p class="card__text" data-i18n="project2Text">Развёртывание и сопровождение тестовых окружений: Docker/Compose на VM, поддомены, reverse‑proxy, SSL по необходимости. Команда получает стабильные стенды для разработки и проверок. Основная платформа компании — GitHub + GCP/Kubernetes (миграцию вела другая команда); я обеспечивал временные Docker-окружения и инфраструктурную поддержку.</p>
-<div class="meta">
-<span class="meta__item">Docker/Compose</span>
-<span class="meta__item">Nginx</span>
-<span class="meta__item">DNS/SSL</span>
-<span class="meta__item">GitHub</span>
-</div>
-<a class="card__project-link link--external" href="https://careclix.com" rel="noopener noreferrer" target="_blank" data-i18n="projectLink2">Сайт: careclix.com</a>
-</article>
-<article class="card card--project">
-<div class="card__project-logo"><img src="assets/korporatio-logo.png" alt="Korporatio" class="card__project-logo-img" width="120" height="48"/></div>
-<h3 class="card__title" data-i18n="project3Title">Korporatio — CI/CD для Web и Solana</h3>
-<p class="card__text" data-i18n="project3Text">Деплой frontend и backend из GitLab: сборка образов, окружения, конфиги, reverse‑proxy. Настроил CI/CD для бэкенда и смарт-контрактов Solana — воспроизводимые сборки и единый процесс доставки. После обновлений держу стабильность: диагностика, логи, правки деплоя.</p>
-<div class="meta">
-<span class="meta__item">GitLab CI/CD</span>
-<span class="meta__item">Docker</span>
-<span class="meta__item">Nginx</span>
-<span class="meta__item">Solana CI</span>
-</div>
-<a class="card__project-link link--external" href="https://korporatio.com" rel="noopener noreferrer" target="_blank" data-i18n="projectLink3">Сайт: korporatio.com</a>
-</article>
-<article class="card card--project">
-<div class="card__project-logo"><img src="assets/onthemend-logo.png" alt="On The Mend" class="card__project-logo-img" width="120" height="48"/></div>
-<h3 class="card__title" data-i18n="project4Title">On The Mend — production в AWS под контролем</h3>
-<p class="card__text" data-i18n="project4Text">Поддержка prod/stage в облаке: ECS/EC2, ALB, Route53, RDS (PostgreSQL), ElastiCache (Redis), S3. Мониторинг и разбор инцидентов через CloudWatch. Результат — сервисы стабильны после релизов, сбои разбираются и закрываются профилактикой.</p>
-<div class="meta">
-<span class="meta__item">AWS</span>
-<span class="meta__item">ALB/Route53</span>
-<span class="meta__item">RDS/Redis</span>
-<span class="meta__item">CloudWatch</span>
-</div>
-<a class="card__project-link link--external" href="https://onthemend.com" rel="noopener noreferrer" target="_blank" data-i18n="projectLink4">Сайт: onthemend.com</a>
-</article>
-</div>
-</div>
-</section>
-<!-- EXPERIENCE -->
-<section class="section" id="experience">
-<div class="container">
-<h2 class="section__title" data-i18n="sectionExperienceTitle">Опыт и подход</h2>
-<div class="cards">
-<div class="card">
-<div class="card__topic">
-<img src="assets/sentry.svg" alt="" class="card__topic-icon" width="32" height="32" aria-hidden="true"/>
-<span class="card__title" data-i18n="expCard1Title">Инциденты</span>
-</div>
-<p class="card__text" data-i18n="expCard1Text">Быстро возвращаю сервис в строй: проверка upstream (Nginx, порты, контейнеры), логи, нагрузка. Устраняю причину и закрепляю результат — алерты, лимиты, автоперезапуски и документация, чтобы подобное не повторилось.</p>
-</div>
-<div class="card">
-<div class="card__topic">
-<img src="assets/gitlab.svg" alt="" class="card__topic-icon" width="32" height="32" aria-hidden="true"/>
-<span class="card__title" data-i18n="expCard2Title">CI/CD</span>
-</div>
-<p class="card__text" data-i18n="expCard2Text">Перевёл ручные выкладки в GitLab CI/CD: сборка → образы → деплой по SSH с безопасным reload Nginx. Встроил миграции БД и health‑checks, откат по тегам — релизы предсказуемые и без простоя.</p>
-</div>
-<div class="card">
-<div class="card__topic">
-<img src="assets/prometheus.svg" alt="" class="card__topic-icon" width="32" height="32" aria-hidden="true"/>
-<span class="card__title" data-i18n="expCard3Title">Мониторинг</span>
-</div>
-<p class="card__text" data-i18n="expCard3Text">Держу под контролем то, от чего зависит стабильность: CPU, RAM, диск, сеть, соединения и ошибки, latency, RPS, метрики БД и очереди приложений. Цель — заметить проблему до пользователя.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- CONTACTS -->
-<section class="section" id="contacts">
-<div class="container">
-<div class="contact">
-<div>
-<div class="section__title-wrap">
-<img src="assets/icon-telegram.svg" alt="" class="section__title-icon" width="36" height="36" aria-hidden="true"/>
-<h2 class="section__title" data-i18n="sectionContactsTitle">Контакты</h2>
-</div>
-<p class="section__lead" data-i18n="sectionContactsLead">Открыт к предложениям. Напишите в Telegram или на почту — отвечу в течение дня.</p>
-<div class="contact__looking" data-i18n="contactLooking">Ищу позицию Junior или Middle DevOps. Готов подтвердить уровень на собеседовании и к тестовому заданию. Удалённо или релокация. CI/CD, контейнеры, мониторинг.</div>
-<div class="contact__links">
-<div class="contact__link contact__link--email">
-<span class="contact__k">Email</span>
-<span class="contact__v">
-<a href="mailto:gleb.moskalov@mail.ru">gleb.moskalov@mail.ru</a>
-<button type="button" class="contact__copy" data-i18n-aria="contactCopyAria" data-i18n-title="contactCopyAria" data-i18n="contactCopy" data-copy="gleb.moskalov@mail.ru">Копировать</button>
-</span>
-</div>
-<a class="contact__link contact__link--telegram link--external" href="https://t.me/nevnature" rel="noopener noreferrer" target="_blank" data-i18n-title="contactTelegramTitle">
-<span class="contact__k">Telegram</span>
-<span class="contact__v">@nevnature</span>
-</a>
-<div class="contact__link contact__link--city">
-<span class="contact__k" data-i18n="contactCity">Город</span>
-<span class="contact__v" data-i18n="contactCityVal">Краснодар (удалённо)</span>
-</div>
-<div class="contact__link contact__link--languages">
-<span class="contact__k" data-i18n="contactLanguages">Языки</span>
-<span class="contact__v" data-i18n="contactLanguagesVal">Русский — родной, English B1</span>
-</div>
-</div>
-</div>
-<div class="contact__card">
-<div class="contact__card-title" data-i18n="contactCardTitle">Быстрое действие</div>
-<p class="contact__card-text" data-i18n="contactCardText">Скачайте актуальное резюме в PDF — удобно отправить в ATS или переслать HR и руководителю.</p>
-<a class="btn btn--primary btn--full" download="Gleb_Moskalev_CV.pdf" href="cv.pdf" data-i18n="btnCv">Скачать резюме</a>
-<p class="contact__cv-date"><span data-i18n="cvDate">Резюме актуально на февраль 2026</span></p>
-</div>
-</div>
-</div>
-</section>
-<footer class="footer">
-<div class="container footer__inner">
-<div class="footer__left">© <span id="year"></span> Глеб Москалёв · <span data-i18n="footerUpdated">Обновлено 25 февраля 2026</span> · <a href="#top" class="footer__top" data-i18n="footerTop">Наверх</a></div>
-<div class="footer__right" data-i18n="footerMade">Сделано на HTML/CSS/JS · Локально: Kubernetes (minikube), в интернет: GitHub Pages</div>
-<div class="footer__counter" aria-hidden="true">
-  <span data-i18n="counterVisits">Просмотров</span>: <span id="busuanzi_value_site_pv">–</span> · <span data-i18n="counterVisitors">Посетителей</span>: <span id="busuanzi_value_site_uv">–</span>
-</div>
-</div>
-</footer>
-<a href="#top" class="back-to-top" id="backToTop" data-i18n-aria="ariaBackToTop">↑</a>
-</main>
-<!-- маленький unobtrusive toast (не перекрывает контент) -->
-<div aria-atomic="true" aria-live="polite" class="toast" id="toast" role="status"></div>
-<script src="app.js?v=20260221"></script>
-<script src="app-premium.js?v=1"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="gsap-premium.js?v=1"></script>
-<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=106952210', 'ym');
+<body id="top">
+  <a class="skip" href="#main" data-i18n="skip">Перейти к содержимому</a>
+  <header class="header">
+    <div class="shell header__inner">
+      <a class="brand" href="#top" aria-label="На главную" data-i18n-aria="homeAria">GM<span aria-hidden="true">/</span></a>
+      <nav class="navigation" aria-label="Разделы портфолио" data-i18n-aria="mainNav" data-scrollspy>
+        <a href="#projects" data-i18n="navWork" data-ui-icon="projects">Проекты</a>
+        <a href="services/" data-i18n="navServices" data-ui-icon="services">Услуги</a>
+        <a href="#about" data-i18n="navAbout" data-ui-icon="person">Обо мне</a>
+        <a href="#skills" data-i18n="navSkills" data-ui-icon="tools">Стек</a>
+        <a href="#contacts" data-i18n="navContacts" data-ui-icon="chat">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button id="langToggle" class="language" data-ui-icon="language" type="button" aria-label="English" title="English" hidden>EN</button>
+        <a class="button button--dark header__cv" href="cv.pdf" download="Gleb_Moskalev_CV.pdf" data-i18n="cv" data-ui-icon="file">Резюме PDF</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="cover" aria-labelledby="name">
+      <div class="cover__media" aria-hidden="true"></div>
+      <div class="shell cover__body">
+        <div class="cover__intro">
+          <p class="cover__role"><span data-i18n="heroRole" data-ui-icon="person">Разработчик и DevOps-инженер</span><span class="cover__experience" data-i18n="heroExperience">2+ года в production</span></p>
+          <h1 id="name" data-i18n="name">Глеб Москалёв</h1>
+          <p class="cover__line" data-i18n="heroLead">Разрабатываю ИИ-агентов и приложения для браузеров, iOS и Android. Дорабатываю действующие системы и сопровождаю продукты после запуска.</p>
+          <div class="cover__actions">
+            <a class="button button--accent" href="#contacts" data-i18n="heroContact" data-ui-icon="chat">Обсудить задачу</a>
+            <a class="button button--outline" href="#projects" data-i18n="viewProjects" data-ui-icon="projects">Проекты</a>
+          </div>
+        </div>
+        <figure class="pipeline-preview" aria-labelledby="pipeline-preview-title" data-scene="pipeline">
+          <figcaption id="pipeline-preview-title" data-i18n="pipelinePreviewTitle" data-ui-icon="flow">Схема релиза в production</figcaption>
+          <ol class="pipeline-preview__steps" role="list">
+            <li><div class="pipeline-preview__node"><strong data-i18n="releaseTag">Тег Git</strong><small>vX.Y.Z</small></div></li>
+            <li><div class="pipeline-preview__node"><strong data-i18n="releaseBuild">Сборка</strong><small data-i18n="releaseBuildDetail">Образы Docker</small></div></li>
+            <li><div class="pipeline-preview__node"><strong data-i18n="releaseDeploy">Выкладка</strong><small>Production</small></div></li>
+            <li><div class="pipeline-preview__node"><strong data-i18n="releaseCheck">Проверка</strong><small data-i18n="releaseCheckShort">Доступность</small></div></li>
+          </ol>
+          <div class="pipeline-preview__footer">
+            <span data-i18n="pipelineRollback" data-ui-icon="cycle">Откат при сбое</span>
+            <a href="#technorely" data-i18n="pipelineCase" data-ui-icon="projects">Кейс Technorely</a>
+          </div>
+        </figure>
+      </div>
+    </section>
 
-    ym(106952210, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/106952210" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
+    <section class="section services-overview" id="services" aria-labelledby="services-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="services-title" data-i18n="servicesOverviewTitle" data-ui-icon="services">Разработка и IT-услуги</h2>
+          <p data-i18n="servicesOverviewLead">Могу запустить продукт с нуля, доработать существующую систему или взять её на сопровождение.</p>
+        </div>
+        <ul class="service-shortcuts" role="list">
+          <li><a href="services/ai-agents/" data-service-icon="ai"><strong data-i18n="serviceAgentsTitle">Разработка ИИ-агентов</strong><span data-i18n="serviceOverviewAutomation">База знаний, ответы в чате, приём заявок и интеграции</span></a></li>
+          <li><a href="services/#product-development" data-service-icon="apps"><strong data-i18n="homeServiceApps">Разработка приложений</strong><span data-i18n="serviceOverviewProduct">Веб-приложения, мобильные сервисы, личные кабинеты и внутренние инструменты</span></a></li>
+          <li><a href="services/#devops-support" data-service-icon="devops"><strong data-i18n="homeServiceSupport">Сопровождение и DevOps</strong><span data-i18n="serviceOverviewSupport">Доработка, релизы, мониторинг и поддержка в production</span></a></li>
+        </ul>
+        <a class="button button--dark" href="services/" data-i18n="viewAllServices" data-ui-icon="services">Все IT-услуги</a>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="projects-title" data-i18n="projectsTitle" data-ui-icon="projects">Избранные проекты</h2>
+          <p data-i18n="projectsLead">Проекты по разработке ИИ-агентов, автоматизации релизов и сопровождению приложений.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project project--featured" id="technorely">
+            <div class="project__overview">
+              <div class="project__art project__art--technorely" aria-hidden="true">
+                <div class="project__brand"><img class="project__mark" src="assets/technorely-logo.png" width="434" height="434" alt="" loading="lazy"><span>Technorely</span></div>
+              </div>
+              <div class="project__body">
+                <h3>Technorely</h3>
+                <p class="project__subtitle" data-i18n="technorely_title">От ветки до релиза</p>
+                <p class="project__result" data-i18n="technorely_result">Команда проверяет изменения в отдельном окружении до слияния веток. При сбое релиза фронтенд и бэкенд автоматически откатываются к предыдущей версии.</p>
+                <ul class="project__stack"><li>GitLab CI/CD</li><li>Docker Compose</li><li>PostgreSQL</li></ul>
+                <details class="project__details">
+                  <summary data-i18n="caseDetails">Мой вклад</summary>
+                  <ol>
+                    <li><strong data-i18n="technorely_1_label">Тестовые окружения</strong><p data-i18n="technorely_1_body">Настроил отдельные тестовые окружения для веток feat/*. Команда может проверить изменения на работающем стенде до слияния веток.</p></li>
+                    <li><strong data-i18n="technorely_2_label">Миграции БД</strong><p data-i18n="technorely_2_body">Добавил миграции PostgreSQL в процесс выкладки, чтобы обновления приложения и базы проходили в рамках одного релиза.</p></li>
+                    <li><strong data-i18n="technorely_4_label">Откат</strong><p data-i18n="technorely_4_body">Автоматизировал откат фронтенда и бэкенда к предыдущему тегу при неудачном релизе. Для PostgreSQL предусмотрел восстановление из дампа.</p></li>
+                  </ol>
+                </details>
+                <a class="project__site" href="https://technorely.com" target="_blank" rel="noopener noreferrer">technorely.com</a>
+              </div>
+            </div>
+            <section class="release-flow" aria-labelledby="technorely-flow" data-scene="release">
+              <h4 id="technorely-flow" data-i18n="releaseFlowTitle" data-ui-icon="flow">Релиз фронтенда и бэкенда</h4>
+              <ol class="release-flow__steps" role="list">
+                <li><details>
+                  <summary><strong data-i18n="releaseTag">Тег Git</strong><small data-i18n="releaseTagDetail">Защищённый тег vX.Y.Z</small></summary>
+                  <p data-i18n="releaseTagBody">Защищённый тег версии запускает релизный пайплайн в GitLab CI.</p>
+                </details></li>
+                <li><details>
+                  <summary><strong data-i18n="releaseBuild">Сборка</strong><small data-i18n="releaseBuildDetail">Образы Docker</small></summary>
+                  <p data-i18n="releaseBuildBody">Пайплайн фронтенда в GitLab CI автоматически собирает и публикует образ Docker с тегом версии.</p>
+                </details></li>
+                <li><details>
+                  <summary><strong data-i18n="releaseDeploy">Выкладка</strong><small data-i18n="releaseDeployDetail">Production</small></summary>
+                  <p data-i18n="technorely_3_body">Настроил выкладку фронтенда и бэкенда в production по тегам Git. В пайплайне фронтенда для выкладки требуется ручное подтверждение.</p>
+                </details></li>
+                <li><details>
+                  <summary><strong data-i18n="releaseCheck">Проверка</strong><small data-i18n="releaseCheckDetail">Проверки доступности и мониторинг</small></summary>
+                  <p data-i18n="releaseCheckBody">После выкладки CI проверяет HTTP-доступность фронтенда. При сбое релиза оба компонента откатываются к предыдущему тегу.</p>
+                </details></li>
+              </ol>
+            </section>
+          </article>
+          <article class="project project--featured" id="technorely-ai" aria-labelledby="technorely-ai-title">
+            <div class="project__overview">
+              <div class="project__art project__art--agent" aria-hidden="true">
+                <div class="project__brand project__brand--agent" data-service-icon="ai"><span>Technorely</span></div>
+              </div>
+              <div class="project__body">
+                <h3 id="technorely-ai-title" data-i18n="agentTitle">ИИ-агент для Technorely</h3>
+                <p class="project__subtitle" data-i18n="agentContribution">Разработал агента, подключил его к сайту и настроил сценарии работы.</p>
+                <p class="project__result" data-i18n="agentResult">Посетитель может задать вопрос об услугах, описать свой проект и получить предварительную оценку стоимости в одном чате.</p>
+                <ul class="project__stack" role="list">
+                  <li data-i18n="agentKnowledge">База знаний</li>
+                  <li data-i18n="agentIntake">Приём заявок</li>
+                  <li data-i18n="agentEstimate">Оценка стоимости</li>
+                </ul>
+                <div class="project__links">
+                  <a class="project__site" href="services/ai-agents/" data-i18n="serviceAgentsTitle">Разработка ИИ-агентов</a>
+                  <a class="project__site" href="https://technorely.com/" target="_blank" rel="noopener noreferrer" data-i18n="agentWebsite">Сайт Technorely</a>
+                </div>
+              </div>
+            </div>
+            <figure class="project-flow project-flow--agent" aria-labelledby="agent-flow-title" data-scene="agent">
+              <figcaption id="agent-flow-title" data-i18n="agentFlowTitle" data-ui-icon="chat">Фрагмент диалога</figcaption>
+              <div class="agent-evidence">
+                <div>
+                  <ol class="agent-evidence__messages" role="list">
+                    <li><strong data-i18n="agentVisitor">Посетитель</strong><span data-i18n="agentVisitorMessage">Хочу сайт для логистики.</span></li>
+                    <li><strong data-i18n="agentAssistant">ИИ-агент</strong><span data-i18n="agentAssistantMessage">Расскажите подробнее о целях сайта и ключевых функциях, которые вы хотите добавить.</span></li>
+                  </ol>
+                  <p class="agent-evidence__status" data-i18n="agentHandoff">Диалог передан команде.</p>
+                </div>
+                <a class="agent-evidence__screen" href="assets/technorely-agent-widget.png" target="_blank" rel="noopener noreferrer">
+                  <img src="assets/technorely-agent-widget.png" width="443" height="734" alt="" loading="lazy">
+                  <span data-i18n="agentScreenshot" data-ui-icon="camera">Скриншот виджета</span>
+                </a>
+              </div>
+            </figure>
+          </article>
+          <article class="project project--featured" id="aws">
+            <div class="project__overview">
+              <div class="project__art project__art--aws" aria-hidden="true">
+                <div class="project__brand"><img class="project__mark" src="assets/onthemend-logo.png" width="180" height="180" alt="" loading="lazy"><span>On The Mend</span></div>
+              </div>
+              <div class="project__body">
+                <h3>On The Mend</h3>
+                <p class="project__subtitle" data-i18n="aws_title">Инфраструктура в AWS и мобильные приложения</p>
+                <p class="project__result" data-i18n="aws_result">Метрики и логи CloudWatch помогают проследить, где возникла проблема, от балансировщика до приложения и базы данных.</p>
+                <ul class="project__stack"><li>ECS</li><li>RDS</li><li>CloudWatch</li></ul>
+                <details class="project__details">
+                  <summary data-i18n="caseDetails">Мой вклад</summary>
+                  <ol>
+                    <li><strong data-i18n="aws_1_label">Трафик</strong><p data-i18n="aws_1_body">Поддерживал DNS в Route 53 и маршрутизацию через Application Load Balancer.</p></li>
+                    <li><strong data-i18n="aws_2_label">Сервисы</strong><p data-i18n="aws_2_body">Поддерживал рабочее и предрелизное окружения в AWS с ECS и EC2, а также мобильные приложения On The Mend.</p></li>
+                    <li><strong data-i18n="aws_3_label">Данные</strong><p data-i18n="aws_3_body">Поддерживал PostgreSQL в Amazon RDS и Redis в ElastiCache.</p></li>
+                    <li><strong data-i18n="aws_4_label">Диагностика</strong><p data-i18n="aws_4_body">Разбирал инциденты в CloudWatch. Смотрел показатели приложения и компонентов инфраструктуры.</p></li>
+                  </ol>
+                </details>
+                <a class="project__site" href="https://onthemend.com" target="_blank" rel="noopener noreferrer">onthemend.com</a>
+              </div>
+            </div>
+            <figure class="project-flow" aria-labelledby="aws-trace-title" data-scene="trace">
+              <figcaption id="aws-trace-title" data-i18n="traceHeading" data-ui-icon="monitor">Диагностика в CloudWatch</figcaption>
+              <ol role="list">
+                <li><strong data-i18n="aws_1_label">Трафик</strong><span>Route 53 / ALB</span></li>
+                <li><strong data-i18n="aws_2_label">Сервисы</strong><span>ECS / EC2</span></li>
+                <li><strong data-i18n="aws_3_label">Данные</strong><span>RDS / ElastiCache</span></li>
+              </ol>
+            </figure>
+          </article>
+          <article class="project" id="careclix" data-reveal>
+            <div class="project__art project__art--careclix" aria-hidden="true">
+              <div class="project__brand"><img class="project__wordmark" src="assets/careclix-logo.png" width="265" height="60" alt="" loading="lazy"></div>
+            </div>
+            <div class="project__body">
+              <h3>Careclix</h3>
+              <p class="project__subtitle" data-i18n="careclix_title">Отдельные стенды для разработки и тестирования</p>
+              <p class="project__result" data-i18n="careclix_result">Разработчики и тестировщики получили отдельные окружения для проверки изменений.</p>
+              <ul class="project__stack"><li>Docker Compose</li><li>Nginx</li><li>DNS / TLS</li></ul>
+              <details class="project__details">
+                <summary data-i18n="caseDetails">Мой вклад</summary>
+                <ol>
+                <li><strong data-i18n="careclix_1_label">Окружение</strong><p data-i18n="careclix_1_body">Разворачивал тестовые окружения на виртуальных машинах с Docker Compose.</p></li>
+                <li><strong data-i18n="careclix_2_label">Доступ</strong><p data-i18n="careclix_2_body">Настраивал поддомены и обратный прокси. При необходимости подключал TLS.</p></li>
+                <li><strong data-i18n="careclix_3_label">Проверка</strong><p data-i18n="careclix_3_body">Сопровождал стенды, на которых разработчики и QA проверяли изменения.</p></li>
+                </ol>
+              </details>
+              <a class="project__site" href="https://careclix.com" target="_blank" rel="noopener noreferrer">careclix.com</a>
+            </div>
+          </article>
+          <article class="project" id="korporatio" data-reveal>
+            <div class="project__art project__art--korporatio" aria-hidden="true">
+              <div class="project__brand"><img class="project__wordmark" src="assets/korporatio-logo.png" width="284" height="52" alt="" loading="lazy"></div>
+            </div>
+            <div class="project__body">
+              <h3>Korporatio</h3>
+              <p class="project__subtitle" data-i18n="korporatio_title">Релизы веб-сервисов и смарт-контрактов Solana</p>
+              <p class="project__result" data-i18n="korporatio_result">Сборки стали воспроизводимыми. Для веб-сервисов и смарт-контрактов появился общий процесс выкладки.</p>
+              <ul class="project__stack"><li>GitLab CI/CD</li><li>Docker</li><li>Solana</li></ul>
+              <details class="project__details">
+                <summary data-i18n="caseDetails">Мой вклад</summary>
+                <ol>
+                <li><strong data-i18n="korporatio_1_label">Веб-сервисы</strong><p data-i18n="korporatio_1_body">Настроил в GitLab сборку образов, конфигурацию окружений и выкладку фронтенда и бэкенда.</p></li>
+                <li><strong data-i18n="korporatio_2_label">Solana</strong><p data-i18n="korporatio_2_body">Настроил пайплайны для бэкенда и смарт-контрактов Solana.</p></li>
+                <li><strong data-i18n="korporatio_3_label">Выкладка</strong><p data-i18n="korporatio_3_body">Настроил воспроизводимый процесс сборки и выкладки. После обновлений разбирал проблемы по логам.</p></li>
+                </ol>
+              </details>
+              <a class="project__site" href="https://korporatio.com" target="_blank" rel="noopener noreferrer">korporatio.com</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="shell about__inner">
+        <figure class="portrait">
+          <img src="assets/cafe-portrait.webp" width="1122" height="1402" loading="lazy" alt="Глеб Москалёв в кафе с MacBook" data-i18n-alt="portraitAlt">
+          <figcaption>
+            <span data-ui-icon="location" data-i18n="locationCity">Краснодар</span>
+            <span data-ui-icon="remote" data-i18n="locationRemote">Удалённо</span>
+          </figcaption>
+        </figure>
+        <div class="about__copy">
+          <h2 id="about-title" data-i18n="aboutTitle" data-ui-icon="person">Обо мне</h2>
+          <p class="about__intro" data-i18n="aboutIntro">Поддерживаю рабочие и предрелизные окружения — от сборки и выкладки до диагностики и восстановления.</p>
+          <p data-i18n="aboutBody">Планирую, как проверить релиз и при необходимости его откатить. При сбое сначала восстанавливаю доступность, затем ищу причину по метрикам и логам и фиксирую решение в документации.</p>
+          <div class="career" id="career">
+            <h3 data-i18n="careerTitleShort" data-ui-icon="career">Карьера</h3>
+            <ol class="career__timeline">
+              <li>
+                <span data-i18n="periodCurrent">Дек. 2023 — н. в.</span>
+                <div>
+                  <strong>DevOps Engineer</strong>
+                  <ul class="career__projects" role="list" aria-label="Проекты" data-i18n-aria="navWork">
+                    <li><a href="#technorely">Technorely</a></li>
+                    <li><a href="#aws">On The Mend</a></li>
+                    <li><a href="#careclix">Careclix</a></li>
+                    <li><a href="#korporatio">Korporatio</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li><span data-i18n="periodIntern">Сент. — дек. 2023</span><div><strong>Technorely</strong><small>DevOps Intern</small></div></li>
+            </ol>
+            <p class="quiet" data-i18n="careerAvailability" data-ui-icon="remote">Рассматриваю удалённую работу и релокацию.</p>
+          </div>
+          <div class="education" id="education">
+            <h3 data-i18n="education" data-ui-icon="education">Образование</h3>
+            <p data-i18n="university">Национальный юридический университет им. Ярослава Мудрого</p>
+            <p class="quiet" data-i18n="educationDates">2018–2020 · английский B1</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="skills-title" data-i18n="skillsTitle" data-ui-icon="tools">Инструменты</h2>
+          <p data-i18n="skillsLead">Основные инструменты из проектов портфолио.</p>
+        </div>
+        <ul class="skill__tools skills__featured" role="list">
+          <li><img src="assets/gitlab.svg" alt="" loading="lazy">GitLab CI/CD</li>
+          <li><img src="assets/docker.svg" alt="" loading="lazy">Docker</li>
+          <li><img src="assets/docker-compose.svg" alt="" loading="lazy">Docker Compose</li>
+          <li><img src="assets/amazon.svg" alt="" loading="lazy">AWS</li>
+          <li><img src="assets/amazon.svg" alt="" loading="lazy">CloudWatch</li>
+          <li><img src="assets/Nginx.svg" alt="" loading="lazy">Nginx</li>
+          <li><img src="assets/postgresql.svg" alt="" loading="lazy">PostgreSQL</li>
+          <li><img src="assets/redis.svg" alt="" loading="lazy">Redis</li>
+        </ul>
+        <details class="skills__all">
+          <summary data-i18n="allSkills">Весь стек</summary>
+          <div class="skill-grid">
+            <div class="skill">
+              <h3 data-i18n="delivery" data-ui-icon="flow">Доставка изменений</h3>
+              <ul class="skill__tools" role="list">
+                <li><img src="assets/gitlab.svg" alt="" loading="lazy">GitLab CI/CD</li>
+                <li><img src="assets/docker.svg" alt="" loading="lazy">Docker</li>
+                <li><img src="assets/docker-compose.svg" alt="" loading="lazy">Docker Compose</li>
+                <li><img src="assets/git.svg" alt="" loading="lazy">Git</li>
+                <li><img src="assets/bash.svg" alt="" loading="lazy">Bash</li>
+                <li><img src="assets/jenkins.svg" alt="" loading="lazy">Jenkins</li>
+                <li><img src="assets/github.svg" alt="" loading="lazy">GitHub</li>
+                <li><img src="assets/bitbucket.svg" alt="" loading="lazy">Bitbucket</li>
+              </ul>
+            </div>
+            <div class="skill">
+              <h3 data-i18n="runtime" data-ui-icon="cloud">Инфраструктура</h3>
+              <ul class="skill__tools" role="list">
+                <li><img src="assets/linux.svg" alt="" loading="lazy">Linux</li>
+                <li><img src="assets/kubernetes.svg" alt="" loading="lazy">Kubernetes</li>
+                <li><img src="assets/amazon.svg" alt="" loading="lazy">AWS ECS / EC2 / ALB</li>
+                <li><img src="assets/Nginx.svg" alt="" loading="lazy">Nginx</li>
+                <li><img src="assets/terraform.svg" alt="" loading="lazy">Terraform</li>
+                <li><img src="assets/ansible.svg" alt="" loading="lazy">Ansible</li>
+                <li><img src="assets/Hetzner.svg" alt="" loading="lazy">Hetzner</li>
+              </ul>
+            </div>
+            <div class="skill">
+              <h3 data-i18n="signals" data-ui-icon="monitor">Наблюдаемость</h3>
+              <ul class="skill__tools" role="list">
+                <li><img src="assets/amazon.svg" alt="" loading="lazy">CloudWatch</li>
+                <li><img src="assets/prometheus.svg" alt="" loading="lazy">Prometheus</li>
+                <li><img src="assets/grafana.svg" alt="" loading="lazy">Grafana</li>
+                <li><img src="assets/sentry.svg" alt="" loading="lazy">Sentry</li>
+              </ul>
+            </div>
+            <div class="skill">
+              <h3 data-i18n="data" data-ui-icon="database">Данные</h3>
+              <ul class="skill__tools" role="list">
+                <li><img src="assets/postgresql.svg" alt="" loading="lazy">PostgreSQL</li>
+                <li><img src="assets/amazon.svg" alt="" loading="lazy">RDS</li>
+                <li><img src="assets/redis.svg" alt="" loading="lazy">Redis</li>
+                <li><img src="assets/clickhouse.svg" alt="" loading="lazy">ClickHouse</li>
+                <li><img src="assets/amazon.svg" alt="" loading="lazy">S3</li>
+              </ul>
+            </div>
+            <div class="skill">
+              <h3 data-i18n="networkTools" data-ui-icon="shield">DNS и TLS</h3>
+              <ul class="skill__tools" role="list">
+                <li><img src="assets/cloudflare.svg" alt="" loading="lazy">Cloudflare</li>
+                <li><img src="assets/letsencrypt.svg" alt="" loading="lazy">Let's Encrypt</li>
+                <li><img src="assets/godaddy.svg" alt="" loading="lazy">GoDaddy</li>
+              </ul>
+            </div>
+            <div class="skill">
+              <h3 data-i18n="teamTools" data-ui-icon="team">Командные инструменты</h3>
+              <ul class="skill__tools" role="list">
+                <li><img src="assets/jira.svg" alt="" loading="lazy">Jira</li>
+                <li><img src="assets/confluence.svg" alt="" loading="lazy">Confluence</li>
+                <li><img src="assets/nextcloud.svg" alt="" loading="lazy">Nextcloud</li>
+                <li><img src="assets/bitwarden.svg" alt="" loading="lazy">Bitwarden</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact" id="contacts" aria-labelledby="contacts-title">
+      <div class="shell contact__inner">
+        <div>
+          <h2 id="contacts-title" data-i18n="contactTitle" data-ui-icon="chat">Обсудим вашу задачу</h2>
+          <p data-i18n="contactsLead">Опишите задачу и ожидаемый результат. Уточню детали и предложу первый этап работы или формат сопровождения.</p>
+        </div>
+        <address class="contact__links">
+          <a class="button button--accent" href="https://t.me/nevnature" target="_blank" rel="noopener noreferrer" data-i18n="contactTelegram" data-ui-icon="telegram">Написать в Telegram</a>
+          <a data-ui-icon="mail" href="mailto:gleb.moskalov@mail.ru">gleb.moskalov@mail.ru</a>
+          <button type="button" class="copy" id="copyEmail" data-i18n="copy" hidden data-ui-icon="copy">Копировать</button>
+        </address>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer__inner">
+      <p>© <span id="year">2026</span> <span data-i18n="name">Глеб Москалёв</span></p>
+      <div><a data-ui-icon="github" href="https://github.com/gleb-msk" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#top" data-i18n="backTop">Наверх</a></div>
+    </div>
+  </footer>
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
 </body>
 </html>
